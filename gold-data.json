@@ -1,41 +1,41 @@
 {
-  "fetchedAt": "2026-11-30T08:52:34.216435+00:00",
+  "fetchedAt": "2026-11-30T22:03:35.852421+00:00",
   "gold": {
-    "price": 3685.399902,
-    "updatedAt": "2026-11-30T08:51:59Z"
+    "price": 3653.0,
+    "updatedAt": "2026-11-30T22:03:00Z"
   },
   "silver": {
-    "price": 44.285,
-    "updatedAt": "2026-11-30T08:51:59Z"
+    "price": 43.178001,
+    "updatedAt": "2026-11-30T22:03:00Z"
   },
   "dxy": {
-    "value": 104.19,
-    "changePct": 0.17
+    "value": 104.44,
+    "changePct": 0.41
   },
   "vix": {
-    "value": 23.3,
-    "changePct": -2.14
+    "value": 21.96,
+    "changePct": -7.77
   },
   "wti": {
-    "value": 83.93,
-    "changePct": 1.02
+    "value": 82.52,
+    "changePct": -0.67
   },
   "btc": {
-    "value": 59481.86,
-    "changePct": -0.8
+    "value": 58916.94,
+    "changePct": -1.74
   },
   "spx": {
-    "value": 7297.49,
-    "changePct": 1.6
+    "value": 7344.73,
+    "changePct": 0.65
   },
   "fred": {
     "10y_treasury": {
-      "date": "2026-11-25",
-      "value": 4.85
+      "date": "2026-11-27",
+      "value": 4.94
     },
     "10y_real_rate": {
-      "date": "2026-11-25",
-      "value": 2.73
+      "date": "2026-11-27",
+      "value": 2.79
     }
   },
   "goldapi": null,
@@ -43,12 +43,16 @@
     "dataPoints": 120,
     "minRequired": 10,
     "dxy": -0.91,
-    "realRate": -0.655,
-    "vix": -0.809,
-    "btc": 0.436,
-    "spx": 0.751
+    "realRate": -0.659,
+    "vix": -0.806,
+    "btc": 0.438,
+    "spx": 0.75
   },
   "news": [
+    {
+      "time": "11-30 22:00",
+      "text": "[Fed] Bowman, Supervision and Regulation"
+    },
     {
       "time": "11-25 12:25",
       "text": "[Fed] Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas"
@@ -68,108 +72,26 @@
     {
       "time": "11-19 14:25",
       "text": "[Fed] Jefferson, Monetary Policy amid Frequent and Complex Shocks"
-    },
-    {
-      "time": "11-18 19:00",
-      "text": "[Fed] Minutes of the Federal Open Market Committee, October 27-28, 2026"
     }
   ],
   "newsDebug": {
     "fedError": null,
     "wscnError": "ConnectionError: HTTPSConnectionPool(host='api-prod.wallstreetcn.com', port=443): Max retries exceeded with url: /apiv1/content/lives?channel=global-channel&client=pc&cursor=0&limit=15 (Caused by NameResolutionError(\"HTTPSConnection(host='api-prod.wallstreetcn.com', port=443): Failed to resolve 'api-prod.wallstreetcn.com' ([Errno -2] Name or service not known)\"))",
-    "avError": "接口返回但没有feed字段，原始响应片段: {'Information': 'Thank you for using Alpha Vantage! This is a premium endpoint. You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly unlock all premium en"
+    "avError": "节流跳过(Alpha Vantage每4小时才调用一次,避免超出免费额度)"
   },
   "priceAction": {
-    "alwaysIn": "long",
+    "alwaysIn": "short",
     "bullTrendBarsInLast3": 0,
     "bearTrendBarsInLast3": 0,
     "isTrendStructure": false,
-    "signalBarBull": true,
-    "signalBarPrice": 3700.7,
-    "measuredMoveLow": 3751.75,
-    "measuredMoveHigh": 3828.0,
-    "sma20": 3661.83,
-    "currentPrice": 3675.5
+    "signalBarBull": false,
+    "signalBarPrice": 3659.5,
+    "measuredMoveLow": 3582.7,
+    "measuredMoveHigh": 3617.85,
+    "sma20": 3674.31,
+    "currentPrice": 3653.0
   },
   "bars1h": [
-    {
-      "open": 3547.699951171875,
-      "high": 3573.89990234375,
-      "low": 3544.199951171875,
-      "close": 3550.300048828125
-    },
-    {
-      "open": 3549.5,
-      "high": 3558.699951171875,
-      "low": 3546.10009765625,
-      "close": 3547.800048828125
-    },
-    {
-      "open": 3547.300048828125,
-      "high": 3556.60009765625,
-      "low": 3542.10009765625,
-      "close": 3549.0
-    },
-    {
-      "open": 3548.0,
-      "high": 3549.60009765625,
-      "low": 3521.199951171875,
-      "close": 3521.800048828125
-    },
-    {
-      "open": 3522.39990234375,
-      "high": 3528.10009765625,
-      "low": 3511.300048828125,
-      "close": 3514.800048828125
-    },
-    {
-      "open": 3514.0,
-      "high": 3531.60009765625,
-      "low": 3513.0,
-      "close": 3522.10009765625
-    },
-    {
-      "open": 3522.39990234375,
-      "high": 3567.39990234375,
-      "low": 3514.5,
-      "close": 3561.0
-    },
-    {
-      "open": 3561.39990234375,
-      "high": 3564.5,
-      "low": 3550.800048828125,
-      "close": 3556.60009765625
-    },
-    {
-      "open": 3557.199951171875,
-      "high": 3565.0,
-      "low": 3555.10009765625,
-      "close": 3560.0
-    },
-    {
-      "open": 3559.699951171875,
-      "high": 3560.0,
-      "low": 3511.800048828125,
-      "close": 3518.300048828125
-    },
-    {
-      "open": 3518.699951171875,
-      "high": 3558.800048828125,
-      "low": 3517.300048828125,
-      "close": 3549.10009765625
-    },
-    {
-      "open": 3549.199951171875,
-      "high": 3551.199951171875,
-      "low": 3493.800048828125,
-      "close": 3503.10009765625
-    },
-    {
-      "open": 3503.800048828125,
-      "high": 3517.10009765625,
-      "low": 3481.10009765625,
-      "close": 3499.800048828125
-    },
     {
       "open": 3499.300048828125,
       "high": 3500.800048828125,
@@ -330,7 +252,85 @@
       "open": 3679.60009765625,
       "high": 3688.699951171875,
       "low": 3674.10009765625,
-      "close": 3675.5
+      "close": 3680.800048828125
+    },
+    {
+      "open": 3681.300048828125,
+      "high": 3685.300048828125,
+      "low": 3677.0,
+      "close": 3678.800048828125
+    },
+    {
+      "open": 3678.800048828125,
+      "high": 3689.800048828125,
+      "low": 3677.39990234375,
+      "close": 3689.10009765625
+    },
+    {
+      "open": 3689.300048828125,
+      "high": 3692.699951171875,
+      "low": 3677.39990234375,
+      "close": 3678.5
+    },
+    {
+      "open": 3678.699951171875,
+      "high": 3681.5,
+      "low": 3666.39990234375,
+      "close": 3672.60009765625
+    },
+    {
+      "open": 3672.60009765625,
+      "high": 3677.39990234375,
+      "low": 3649.199951171875,
+      "close": 3653.199951171875
+    },
+    {
+      "open": 3653.199951171875,
+      "high": 3683.60009765625,
+      "low": 3634.60009765625,
+      "close": 3680.0
+    },
+    {
+      "open": 3679.60009765625,
+      "high": 3686.89990234375,
+      "low": 3658.800048828125,
+      "close": 3666.699951171875
+    },
+    {
+      "open": 3666.39990234375,
+      "high": 3668.39990234375,
+      "low": 3650.89990234375,
+      "close": 3657.10009765625
+    },
+    {
+      "open": 3656.89990234375,
+      "high": 3671.199951171875,
+      "low": 3655.0,
+      "close": 3669.300048828125
+    },
+    {
+      "open": 3669.10009765625,
+      "high": 3669.39990234375,
+      "low": 3658.5,
+      "close": 3659.5
+    },
+    {
+      "open": 3659.699951171875,
+      "high": 3662.300048828125,
+      "low": 3654.10009765625,
+      "close": 3656.199951171875
+    },
+    {
+      "open": 3656.39990234375,
+      "high": 3660.89990234375,
+      "low": 3651.10009765625,
+      "close": 3651.699951171875
+    },
+    {
+      "open": 3651.39990234375,
+      "high": 3655.89990234375,
+      "low": 3649.300048828125,
+      "close": 3653.0
     }
   ],
   "bars4h": [
@@ -468,15 +468,37 @@
     },
     {
       "open": 3679.60009765625,
-      "high": 3688.699951171875,
+      "high": 3692.699951171875,
       "low": 3674.10009765625,
-      "close": 3675.5
+      "close": 3678.5
+    },
+    {
+      "open": 3678.699951171875,
+      "high": 3686.89990234375,
+      "low": 3634.60009765625,
+      "close": 3666.699951171875
+    },
+    {
+      "open": 3666.39990234375,
+      "high": 3671.199951171875,
+      "low": 3650.89990234375,
+      "close": 3656.199951171875
+    },
+    {
+      "open": 3656.39990234375,
+      "high": 3660.89990234375,
+      "low": 3649.300048828125,
+      "close": 3653.0
     }
   ],
   "calendar": null,
   "calendarError": "HTTPError: 401 Client Error: Unauthorized for url: https://finnhub.io/api/v1/calendar/economic?token=d9e6h7pr01qh241amrugd9e6h7pr01qh241amrv0 | FMP备选也失败: 未设置 FMP_KEY 环境变量（可选数据源，不影响其他部分）",
-  "cot": null,
-  "cotError": "ReadTimeout: HTTPSConnectionPool(host='publicreporting.cftc.gov', port=443): Read timed out. (read timeout=10)",
+  "cot": {
+    "netLong": 157349,
+    "change": -8783,
+    "reportDate": "2026-11-24"
+  },
+  "cotError": null,
   "gld": null,
   "gldError": "Error: new-line character seen in unquoted field - do you need to open the file with newline=''?"
 }
