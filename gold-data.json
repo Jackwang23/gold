@@ -1,51 +1,51 @@
 {
-  "fetchedAt": "2026-12-04T16:03:52.281559+00:00",
+  "fetchedAt": "2026-12-04T23:16:06.610889+00:00",
   "gold": {
-    "price": 3739.879883,
-    "updatedAt": "2026-12-04T16:03:15Z"
+    "price": 3795.149902,
+    "updatedAt": "2026-12-04T23:15:45Z"
   },
   "silver": {
-    "price": 45.518002,
-    "updatedAt": "2026-12-04T16:03:14Z"
+    "price": 46.3535,
+    "updatedAt": "2026-12-04T23:15:45Z"
   },
   "dxy": {
-    "value": 104.82,
-    "changePct": -0.21
+    "value": 104.94,
+    "changePct": -0.09
   },
   "vix": {
-    "value": 21.08,
-    "changePct": 14.19
+    "value": 21.67,
+    "changePct": 17.39
   },
   "wti": {
-    "value": 82.13,
-    "changePct": -2.64
+    "value": 83.07,
+    "changePct": -1.53
   },
   "btc": {
-    "value": 51139.56,
-    "changePct": -3.07
+    "value": 44143.01,
+    "changePct": -16.33
   },
   "spx": {
-    "value": 7315.62,
-    "changePct": -1.22
+    "value": 7297.07,
+    "changePct": -1.47
   },
   "fred": {
     "10y_treasury": {
-      "date": "2026-12-02",
-      "value": 5.07
+      "date": "2026-12-03",
+      "value": 5.08
     },
     "10y_real_rate": {
-      "date": "2026-12-02",
-      "value": 2.91
+      "date": "2026-12-03",
+      "value": 2.95
     }
   },
   "goldapi": null,
   "correlations": {
     "dataPoints": 120,
     "minRequired": 10,
-    "dxy": -0.928,
-    "realRate": -0.685,
-    "vix": -0.797,
-    "btc": 0.508,
+    "dxy": -0.927,
+    "realRate": -0.684,
+    "vix": -0.798,
+    "btc": 0.503,
     "spx": 0.767
   },
   "news": [
@@ -77,57 +77,21 @@
   "newsDebug": {
     "fedError": null,
     "wscnError": "ConnectionError: HTTPSConnectionPool(host='api-prod.wallstreetcn.com', port=443): Max retries exceeded with url: /apiv1/content/lives?channel=global-channel&client=pc&cursor=0&limit=15 (Caused by NameResolutionError(\"HTTPSConnection(host='api-prod.wallstreetcn.com', port=443): Failed to resolve 'api-prod.wallstreetcn.com' ([Errno -2] Name or service not known)\"))",
-    "avError": "接口返回但没有feed字段，原始响应片段: {'Information': 'Thank you for using Alpha Vantage! This is a premium endpoint. You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly unlock all premium en"
+    "avError": "节流跳过(Alpha Vantage每4小时才调用一次,避免超出免费额度)"
   },
   "priceAction": {
     "alwaysIn": "long",
     "bullTrendBarsInLast3": 1,
     "bearTrendBarsInLast3": 0,
-    "isTrendStructure": false,
+    "isTrendStructure": true,
     "signalBarBull": true,
-    "signalBarPrice": 3731.9,
-    "measuredMoveLow": 3833.05,
-    "measuredMoveHigh": 3901.6,
-    "sma20": 3715.27,
-    "currentPrice": 3764.5
+    "signalBarPrice": 3808.9,
+    "measuredMoveLow": 3904.05,
+    "measuredMoveHigh": 3988.0,
+    "sma20": 3726.16,
+    "currentPrice": 3820.1
   },
   "bars1h": [
-    {
-      "open": 3687.10009765625,
-      "high": 3688.5,
-      "low": 3666.39990234375,
-      "close": 3667.300048828125
-    },
-    {
-      "open": 3667.60009765625,
-      "high": 3677.10009765625,
-      "low": 3662.89990234375,
-      "close": 3667.10009765625
-    },
-    {
-      "open": 3667.300048828125,
-      "high": 3692.800048828125,
-      "low": 3663.39990234375,
-      "close": 3688.300048828125
-    },
-    {
-      "open": 3687.39990234375,
-      "high": 3704.5,
-      "low": 3681.199951171875,
-      "close": 3698.800048828125
-    },
-    {
-      "open": 3698.5,
-      "high": 3701.800048828125,
-      "low": 3681.300048828125,
-      "close": 3693.800048828125
-    },
-    {
-      "open": 3693.800048828125,
-      "high": 3694.300048828125,
-      "low": 3677.5,
-      "close": 3678.0
-    },
     {
       "open": 3677.60009765625,
       "high": 3683.300048828125,
@@ -330,7 +294,43 @@
       "open": 3749.699951171875,
       "high": 3766.39990234375,
       "low": 3736.199951171875,
-      "close": 3764.5
+      "close": 3756.89990234375
+    },
+    {
+      "open": 3757.10009765625,
+      "high": 3794.0,
+      "low": 3756.89990234375,
+      "close": 3790.699951171875
+    },
+    {
+      "open": 3790.60009765625,
+      "high": 3797.5,
+      "low": 3784.199951171875,
+      "close": 3787.5
+    },
+    {
+      "open": 3787.699951171875,
+      "high": 3793.199951171875,
+      "low": 3779.0,
+      "close": 3791.300048828125
+    },
+    {
+      "open": 3791.60009765625,
+      "high": 3814.0,
+      "low": 3790.5,
+      "close": 3808.89990234375
+    },
+    {
+      "open": 3810.39990234375,
+      "high": 3814.800048828125,
+      "low": 3803.199951171875,
+      "close": 3811.0
+    },
+    {
+      "open": 3810.800048828125,
+      "high": 3821.800048828125,
+      "low": 3805.5,
+      "close": 3820.10009765625
     }
   ],
   "bars4h": [
@@ -504,17 +504,23 @@
     },
     {
       "open": 3749.699951171875,
-      "high": 3766.39990234375,
+      "high": 3797.5,
       "low": 3736.199951171875,
-      "close": 3764.5
+      "close": 3791.300048828125
+    },
+    {
+      "open": 3791.60009765625,
+      "high": 3821.800048828125,
+      "low": 3790.5,
+      "close": 3820.10009765625
     }
   ],
   "calendar": null,
   "calendarError": "HTTPError: 401 Client Error: Unauthorized for url: https://finnhub.io/api/v1/calendar/economic?token=d9e6h7pr01qh241amrugd9e6h7pr01qh241amrv0 | FMP备选也失败: 未设置 FMP_KEY 环境变量（可选数据源，不影响其他部分）",
   "cot": {
-    "netLong": 157349,
-    "change": -8783,
-    "reportDate": "2026-11-24"
+    "netLong": 151238,
+    "change": -6111,
+    "reportDate": "2026-12-01"
   },
   "cotError": null,
   "gld": null,
