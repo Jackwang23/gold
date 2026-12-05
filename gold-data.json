@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-04T23:16:06.610889+00:00",
+  "fetchedAt": "2026-12-05T04:38:07.775030+00:00",
   "gold": {
     "price": 3795.149902,
-    "updatedAt": "2026-12-04T23:15:45Z"
+    "updatedAt": "2026-12-05T04:37:46Z"
   },
   "silver": {
     "price": 46.3535,
-    "updatedAt": "2026-12-04T23:15:45Z"
+    "updatedAt": "2026-12-05T04:37:45Z"
   },
   "dxy": {
     "value": 104.94,
@@ -17,12 +17,12 @@
     "changePct": 17.39
   },
   "wti": {
-    "value": 83.07,
-    "changePct": -1.53
+    "value": 83.15,
+    "changePct": -1.43
   },
   "btc": {
-    "value": 44143.01,
-    "changePct": -16.33
+    "value": 44633.25,
+    "changePct": -15.4
   },
   "spx": {
     "value": 7297.07,
@@ -42,11 +42,11 @@
   "correlations": {
     "dataPoints": 120,
     "minRequired": 10,
-    "dxy": -0.927,
-    "realRate": -0.684,
+    "dxy": -0.926,
+    "realRate": -0.688,
     "vix": -0.798,
-    "btc": 0.503,
-    "spx": 0.767
+    "btc": 0.52,
+    "spx": 0.769
   },
   "news": [
     {
@@ -77,19 +77,19 @@
   "newsDebug": {
     "fedError": null,
     "wscnError": "ConnectionError: HTTPSConnectionPool(host='api-prod.wallstreetcn.com', port=443): Max retries exceeded with url: /apiv1/content/lives?channel=global-channel&client=pc&cursor=0&limit=15 (Caused by NameResolutionError(\"HTTPSConnection(host='api-prod.wallstreetcn.com', port=443): Failed to resolve 'api-prod.wallstreetcn.com' ([Errno -2] Name or service not known)\"))",
-    "avError": "节流跳过(Alpha Vantage每4小时才调用一次,避免超出免费额度)"
+    "avError": "接口返回但没有feed字段，原始响应片段: {'Information': 'Thank you for using Alpha Vantage! This is a premium endpoint. You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly unlock all premium en"
   },
   "priceAction": {
     "alwaysIn": "long",
     "bullTrendBarsInLast3": 1,
-    "bearTrendBarsInLast3": 0,
+    "bearTrendBarsInLast3": 1,
     "isTrendStructure": true,
-    "signalBarBull": true,
-    "signalBarPrice": 3808.9,
-    "measuredMoveLow": 3904.05,
-    "measuredMoveHigh": 3988.0,
-    "sma20": 3726.16,
-    "currentPrice": 3820.1
+    "signalBarBull": false,
+    "signalBarPrice": 3783.3,
+    "measuredMoveLow": 3867.25,
+    "measuredMoveHigh": 3951.2,
+    "sma20": 3724.32,
+    "currentPrice": 3783.3
   },
   "bars1h": [
     {
@@ -329,8 +329,8 @@
     {
       "open": 3810.800048828125,
       "high": 3821.800048828125,
-      "low": 3805.5,
-      "close": 3820.10009765625
+      "low": 3783.300048828125,
+      "close": 3783.300048828125
     }
   ],
   "bars4h": [
@@ -511,8 +511,8 @@
     {
       "open": 3791.60009765625,
       "high": 3821.800048828125,
-      "low": 3790.5,
-      "close": 3820.10009765625
+      "low": 3783.300048828125,
+      "close": 3783.300048828125
     }
   ],
   "calendar": null,
