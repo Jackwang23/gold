@@ -1,48 +1,51 @@
 {
-  "fetchedAt": "2026-12-11T20:11:17.205070+00:00",
+  "fetchedAt": "2026-12-12T10:33:00.740142+00:00",
   "gold": {
-    "price": 3718.780029,
-    "updatedAt": "2026-12-11T20:10:25Z"
+    "price": 3731.419922,
+    "updatedAt": "2026-12-12T10:32:26Z"
   },
   "silver": {
-    "price": 43.587502,
-    "updatedAt": "2026-12-11T20:10:24Z"
+    "price": 43.845501,
+    "updatedAt": "2026-12-12T10:32:25Z"
   },
   "dxy": {
-    "value": 105.5,
-    "changePct": -0.16
+    "value": 105.51,
+    "changePct": -0.15
   },
   "vix": {
-    "value": 23.36,
-    "changePct": -10.94
+    "value": 23.25,
+    "changePct": -11.36
   },
   "wti": {
-    "value": 77.06,
-    "changePct": -5.92
+    "value": 77.2,
+    "changePct": -5.75
   },
   "btc": {
-    "value": 46530.68,
-    "changePct": -0.74
+    "value": 47712.09,
+    "changePct": 1.67
   },
   "spx": {
-    "value": 7070.05,
-    "changePct": 0.33
+    "value": 7066.17,
+    "changePct": 0.28
   },
   "fred": {
-    "10y_treasury": null,
+    "10y_treasury": {
+      "date": "2026-12-10",
+      "value": 4.93
+    },
     "10y_real_rate": {
-      "date": "2026-12-09",
-      "value": 2.81
+      "date": "2026-12-10",
+      "value": 2.8
     }
   },
   "goldapi": null,
   "correlations": {
     "dataPoints": 120,
     "minRequired": 10,
-    "dxy": -0.923,
-    "realRate": -0.693,
-    "vix": -0.799,
-    "btc": 0.612,
+    "dxy": -0.922,
+    "realRate": -0.692,
+    "vix": -0.8,
+    "btc": 0.63,
     "spx": 0.778
   },
   "news": [
@@ -74,27 +77,21 @@
   "newsDebug": {
     "fedError": null,
     "wscnError": "ConnectionError: HTTPSConnectionPool(host='api-prod.wallstreetcn.com', port=443): Max retries exceeded with url: /apiv1/content/lives?channel=global-channel&client=pc&cursor=0&limit=15 (Caused by NameResolutionError(\"HTTPSConnection(host='api-prod.wallstreetcn.com', port=443): Failed to resolve 'api-prod.wallstreetcn.com' ([Errno -2] Name or service not known)\"))",
-    "avError": "接口返回但没有feed字段，原始响应片段: {'Information': 'Thank you for using Alpha Vantage! This is a premium endpoint. You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly unlock all premium en"
+    "avError": "节流跳过(Alpha Vantage每4小时才调用一次,避免超出免费额度)"
   },
   "priceAction": {
     "alwaysIn": "long",
-    "bullTrendBarsInLast3": 1,
+    "bullTrendBarsInLast3": 0,
     "bearTrendBarsInLast3": 0,
     "isTrendStructure": false,
     "signalBarBull": true,
     "signalBarPrice": 3749.0,
-    "measuredMoveLow": 3794.6,
-    "measuredMoveHigh": 3845.0,
-    "sma20": 3719.96,
-    "currentPrice": 3744.2
+    "measuredMoveLow": 3794.1,
+    "measuredMoveHigh": 3844.5,
+    "sma20": 3722.81,
+    "currentPrice": 3743.7
   },
   "bars1h": [
-    {
-      "open": 3800.39990234375,
-      "high": 3825.39990234375,
-      "low": 3796.89990234375,
-      "close": 3818.800048828125
-    },
     {
       "open": 3818.5,
       "high": 3826.0,
@@ -325,9 +322,15 @@
     },
     {
       "open": 3743.300048828125,
-      "high": 3745.5,
-      "low": 3741.699951171875,
-      "close": 3744.199951171875
+      "high": 3747.699951171875,
+      "low": 3739.5,
+      "close": 3742.89990234375
+    },
+    {
+      "open": 3742.800048828125,
+      "high": 3755.0,
+      "low": 3742.10009765625,
+      "close": 3743.699951171875
     }
   ],
   "bars4h": [
@@ -507,17 +510,17 @@
     },
     {
       "open": 3741.800048828125,
-      "high": 3749.800048828125,
+      "high": 3755.0,
       "low": 3738.10009765625,
-      "close": 3744.199951171875
+      "close": 3743.699951171875
     }
   ],
   "calendar": null,
   "calendarError": "HTTPError: 401 Client Error: Unauthorized for url: https://finnhub.io/api/v1/calendar/economic?token=d9e6h7pr01qh241amrugd9e6h7pr01qh241amrv0 | FMP备选也失败: 未设置 FMP_KEY 环境变量（可选数据源，不影响其他部分）",
   "cot": {
-    "netLong": 151238,
-    "change": -6111,
-    "reportDate": "2026-12-01"
+    "netLong": 160260,
+    "change": 9022,
+    "reportDate": "2026-12-08"
   },
   "cotError": null,
   "gld": null,
