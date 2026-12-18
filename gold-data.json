@@ -1,32 +1,32 @@
 {
-  "fetchedAt": "2026-12-18T15:13:43.136582+00:00",
+  "fetchedAt": "2026-12-18T19:49:00.937235+00:00",
   "gold": {
-    "price": 3637.679932,
-    "updatedAt": "2026-12-18T15:13:09Z"
+    "price": 3653.52002,
+    "updatedAt": "2026-12-18T19:48:40Z"
   },
   "silver": {
-    "price": 42.399502,
-    "updatedAt": "2026-12-18T15:13:09Z"
+    "price": 42.844501,
+    "updatedAt": "2026-12-18T19:48:39Z"
   },
   "dxy": {
-    "value": 106.4,
-    "changePct": 0.33
+    "value": 106.28,
+    "changePct": 0.21
   },
   "vix": {
-    "value": 19.67,
-    "changePct": -3.48
+    "value": 17.78,
+    "changePct": -12.76
   },
   "wti": {
-    "value": 81.12,
-    "changePct": -0.48
+    "value": 80.6,
+    "changePct": -1.12
   },
   "btc": {
-    "value": 44908.73,
-    "changePct": 0.3
+    "value": 45555.7,
+    "changePct": 1.75
   },
   "spx": {
-    "value": 7222.94,
-    "changePct": 0.37
+    "value": 7299.27,
+    "changePct": 1.43
   },
   "fred": {
     "10y_treasury": {
@@ -44,11 +44,15 @@
     "minRequired": 10,
     "dxy": -0.917,
     "realRate": -0.673,
-    "vix": -0.792,
+    "vix": -0.787,
     "btc": 0.733,
-    "spx": 0.786
+    "spx": 0.785
   },
   "news": [
+    {
+      "time": "12-18 16:00",
+      "text": "[Fed] Bowman, Opening Remarks"
+    },
     {
       "time": "12-16 14:00",
       "text": "[Fed] Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy"
@@ -68,10 +72,6 @@
     {
       "time": "12-09 19:00",
       "text": "[Fed] Federal Reserve issues FOMC statement"
-    },
-    {
-      "time": "12-09 19:00",
-      "text": "[Fed] Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting"
     }
   ],
   "newsDebug": {
@@ -82,40 +82,16 @@
   "priceAction": {
     "alwaysIn": "short",
     "bullTrendBarsInLast3": 0,
-    "bearTrendBarsInLast3": 1,
+    "bearTrendBarsInLast3": 0,
     "isTrendStructure": true,
-    "signalBarBull": false,
-    "signalBarPrice": 3655.0,
-    "measuredMoveLow": 3558.3,
-    "measuredMoveHigh": 3603.0,
-    "sma20": 3689.8,
-    "currentPrice": 3647.7
+    "signalBarBull": true,
+    "signalBarPrice": 3672.9,
+    "measuredMoveLow": 3583.5,
+    "measuredMoveHigh": 3627.3,
+    "sma20": 3680.19,
+    "currentPrice": 3671.1
   },
   "bars1h": [
-    {
-      "open": 3675.39990234375,
-      "high": 3695.800048828125,
-      "low": 3674.800048828125,
-      "close": 3679.10009765625
-    },
-    {
-      "open": 3679.0,
-      "high": 3686.39990234375,
-      "low": 3673.699951171875,
-      "close": 3675.199951171875
-    },
-    {
-      "open": 3675.60009765625,
-      "high": 3693.5,
-      "low": 3671.0,
-      "close": 3691.39990234375
-    },
-    {
-      "open": 3690.800048828125,
-      "high": 3704.0,
-      "low": 3689.39990234375,
-      "close": 3693.89990234375
-    },
     {
       "open": 3693.89990234375,
       "high": 3701.800048828125,
@@ -328,18 +304,36 @@
     },
     {
       "open": 3650.0,
-      "high": 3652.800048828125,
-      "low": 3646.199951171875,
-      "close": 3647.699951171875
+      "high": 3657.60009765625,
+      "low": 3644.199951171875,
+      "close": 3655.60009765625
+    },
+    {
+      "open": 3655.699951171875,
+      "high": 3670.300048828125,
+      "low": 3653.300048828125,
+      "close": 3665.699951171875
+    },
+    {
+      "open": 3666.0,
+      "high": 3674.800048828125,
+      "low": 3661.199951171875,
+      "close": 3672.89990234375
+    },
+    {
+      "open": 3672.89990234375,
+      "high": 3680.89990234375,
+      "low": 3671.699951171875,
+      "close": 3672.89990234375
+    },
+    {
+      "open": 3673.39990234375,
+      "high": 3675.10009765625,
+      "low": 3665.60009765625,
+      "close": 3671.10009765625
     }
   ],
   "bars4h": [
-    {
-      "open": 3737.800048828125,
-      "high": 3756.39990234375,
-      "low": 3704.300048828125,
-      "close": 3743.0
-    },
     {
       "open": 3742.39990234375,
       "high": 3749.800048828125,
@@ -510,9 +504,15 @@
     },
     {
       "open": 3655.199951171875,
-      "high": 3661.60009765625,
-      "low": 3646.199951171875,
-      "close": 3647.699951171875
+      "high": 3674.800048828125,
+      "low": 3644.199951171875,
+      "close": 3672.89990234375
+    },
+    {
+      "open": 3672.89990234375,
+      "high": 3680.89990234375,
+      "low": 3665.60009765625,
+      "close": 3671.10009765625
     }
   ],
   "calendar": null,
