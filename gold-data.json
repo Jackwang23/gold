@@ -1,32 +1,32 @@
 {
-  "fetchedAt": "2026-12-18T08:16:50.652757+00:00",
+  "fetchedAt": "2026-12-18T15:13:43.136582+00:00",
   "gold": {
-    "price": 3671.050049,
-    "updatedAt": "2026-12-18T08:16:09Z"
+    "price": 3637.679932,
+    "updatedAt": "2026-12-18T15:13:09Z"
   },
   "silver": {
-    "price": 42.662998,
-    "updatedAt": "2026-12-18T08:16:08Z"
+    "price": 42.399502,
+    "updatedAt": "2026-12-18T15:13:09Z"
   },
   "dxy": {
-    "value": 106.08,
-    "changePct": 0.03
+    "value": 106.4,
+    "changePct": 0.33
   },
   "vix": {
-    "value": 20.38,
-    "changePct": -14.26
+    "value": 19.67,
+    "changePct": -3.48
   },
   "wti": {
-    "value": 80.47,
-    "changePct": -1.28
+    "value": 81.12,
+    "changePct": -0.48
   },
   "btc": {
-    "value": 44736.82,
-    "changePct": -0.08
+    "value": 44908.73,
+    "changePct": 0.3
   },
   "spx": {
-    "value": 7196.6,
-    "changePct": 3.19
+    "value": 7222.94,
+    "changePct": 0.37
   },
   "fred": {
     "10y_treasury": {
@@ -44,8 +44,8 @@
     "minRequired": 10,
     "dxy": -0.917,
     "realRate": -0.673,
-    "vix": -0.794,
-    "btc": 0.732,
+    "vix": -0.792,
+    "btc": 0.733,
     "spx": 0.786
   },
   "news": [
@@ -77,69 +77,21 @@
   "newsDebug": {
     "fedError": null,
     "wscnError": "ConnectionError: HTTPSConnectionPool(host='api-prod.wallstreetcn.com', port=443): Max retries exceeded with url: /apiv1/content/lives?channel=global-channel&client=pc&cursor=0&limit=15 (Caused by NameResolutionError(\"HTTPSConnection(host='api-prod.wallstreetcn.com', port=443): Failed to resolve 'api-prod.wallstreetcn.com' ([Errno -2] Name or service not known)\"))",
-    "avError": "接口返回但没有feed字段，原始响应片段: {'Information': 'Thank you for using Alpha Vantage! This is a premium endpoint. You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly unlock all premium en"
+    "avError": "节流跳过(Alpha Vantage每4小时才调用一次,避免超出免费额度)"
   },
   "priceAction": {
     "alwaysIn": "short",
     "bullTrendBarsInLast3": 0,
-    "bearTrendBarsInLast3": 0,
-    "isTrendStructure": false,
-    "signalBarBull": true,
-    "signalBarPrice": 3692.8,
-    "measuredMoveLow": 3633.2,
-    "measuredMoveHigh": 3663.0,
-    "sma20": 3705.72,
-    "currentPrice": 3692.8
+    "bearTrendBarsInLast3": 1,
+    "isTrendStructure": true,
+    "signalBarBull": false,
+    "signalBarPrice": 3655.0,
+    "measuredMoveLow": 3558.3,
+    "measuredMoveHigh": 3603.0,
+    "sma20": 3689.8,
+    "currentPrice": 3647.7
   },
   "bars1h": [
-    {
-      "open": 3660.5,
-      "high": 3669.5,
-      "low": 3654.10009765625,
-      "close": 3665.5
-    },
-    {
-      "open": 3665.60009765625,
-      "high": 3667.199951171875,
-      "low": 3636.5,
-      "close": 3637.60009765625
-    },
-    {
-      "open": 3637.5,
-      "high": 3648.699951171875,
-      "low": 3632.699951171875,
-      "close": 3644.300048828125
-    },
-    {
-      "open": 3643.89990234375,
-      "high": 3649.5,
-      "low": 3640.5,
-      "close": 3641.699951171875
-    },
-    {
-      "open": 3641.60009765625,
-      "high": 3659.60009765625,
-      "low": 3634.199951171875,
-      "close": 3654.0
-    },
-    {
-      "open": 3653.800048828125,
-      "high": 3666.39990234375,
-      "low": 3651.5,
-      "close": 3666.199951171875
-    },
-    {
-      "open": 3665.60009765625,
-      "high": 3679.199951171875,
-      "low": 3662.10009765625,
-      "close": 3677.800048828125
-    },
-    {
-      "open": 3677.89990234375,
-      "high": 3680.300048828125,
-      "low": 3672.39990234375,
-      "close": 3676.5
-    },
     {
       "open": 3675.39990234375,
       "high": 3695.800048828125,
@@ -305,8 +257,14 @@
     {
       "open": 3697.60009765625,
       "high": 3700.199951171875,
-      "low": 3695.39990234375,
-      "close": 3696.89990234375
+      "low": 3693.699951171875,
+      "close": 3695.800048828125
+    },
+    {
+      "open": 3696.10009765625,
+      "high": 3696.39990234375,
+      "low": 3688.199951171875,
+      "close": 3690.800048828125
     },
     {
       "open": 3691.0,
@@ -329,23 +287,53 @@
     {
       "open": 3688.39990234375,
       "high": 3693.800048828125,
-      "low": 3685.60009765625,
-      "close": 3692.800048828125
+      "low": 3682.300048828125,
+      "close": 3683.39990234375
+    },
+    {
+      "open": 3683.199951171875,
+      "high": 3683.699951171875,
+      "low": 3664.89990234375,
+      "close": 3670.300048828125
+    },
+    {
+      "open": 3670.60009765625,
+      "high": 3672.60009765625,
+      "low": 3661.0,
+      "close": 3671.5
+    },
+    {
+      "open": 3671.199951171875,
+      "high": 3672.5,
+      "low": 3664.10009765625,
+      "close": 3666.10009765625
+    },
+    {
+      "open": 3666.5,
+      "high": 3677.5,
+      "low": 3666.199951171875,
+      "close": 3673.60009765625
+    },
+    {
+      "open": 3673.5,
+      "high": 3677.0,
+      "low": 3651.800048828125,
+      "close": 3655.0
+    },
+    {
+      "open": 3655.199951171875,
+      "high": 3661.60009765625,
+      "low": 3646.39990234375,
+      "close": 3650.800048828125
+    },
+    {
+      "open": 3650.0,
+      "high": 3652.800048828125,
+      "low": 3646.199951171875,
+      "close": 3647.699951171875
     }
   ],
   "bars4h": [
-    {
-      "open": 3672.39990234375,
-      "high": 3740.199951171875,
-      "low": 3667.199951171875,
-      "close": 3734.199951171875
-    },
-    {
-      "open": 3734.5,
-      "high": 3763.10009765625,
-      "low": 3733.89990234375,
-      "close": 3737.699951171875
-    },
     {
       "open": 3737.800048828125,
       "high": 3756.39990234375,
@@ -505,14 +493,26 @@
     {
       "open": 3723.89990234375,
       "high": 3729.39990234375,
-      "low": 3688.300048828125,
-      "close": 3690.10009765625
+      "low": 3688.199951171875,
+      "close": 3689.800048828125
     },
     {
-      "open": 3690.39990234375,
-      "high": 3693.800048828125,
-      "low": 3685.0,
-      "close": 3692.800048828125
+      "open": 3690.199951171875,
+      "high": 3696.10009765625,
+      "low": 3664.89990234375,
+      "close": 3670.300048828125
+    },
+    {
+      "open": 3670.60009765625,
+      "high": 3677.5,
+      "low": 3651.800048828125,
+      "close": 3655.0
+    },
+    {
+      "open": 3655.199951171875,
+      "high": 3661.60009765625,
+      "low": 3646.199951171875,
+      "close": 3647.699951171875
     }
   ],
   "calendar": null,
