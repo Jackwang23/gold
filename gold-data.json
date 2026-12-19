@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-19T14:30:57.962592+00:00",
+  "fetchedAt": "2026-12-19T18:52:14.857935+00:00",
   "gold": {
     "price": 3657.75,
-    "updatedAt": "2026-12-19T14:30:11Z"
+    "updatedAt": "2026-12-19T18:51:41Z"
   },
   "silver": {
     "price": 42.906502,
-    "updatedAt": "2026-12-19T14:30:10Z"
+    "updatedAt": "2026-12-19T18:51:41Z"
   },
   "dxy": {
     "value": 106.29,
@@ -21,8 +21,8 @@
     "changePct": -0.32
   },
   "btc": {
-    "value": 47216.79,
-    "changePct": 3.31
+    "value": 46841.97,
+    "changePct": 2.49
   },
   "spx": {
     "value": 7301.33,
