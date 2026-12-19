@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-19T18:52:14.857935+00:00",
+  "fetchedAt": "2026-12-19T21:55:26.407278+00:00",
   "gold": {
     "price": 3657.75,
-    "updatedAt": "2026-12-19T18:51:41Z"
+    "updatedAt": "2026-12-19T21:55:00Z"
   },
   "silver": {
     "price": 42.906502,
-    "updatedAt": "2026-12-19T18:51:41Z"
+    "updatedAt": "2026-12-19T21:54:59Z"
   },
   "dxy": {
     "value": 106.29,
@@ -21,26 +21,26 @@
     "changePct": -0.32
   },
   "btc": {
-    "value": 46841.97,
-    "changePct": 2.49
+    "value": 47224.98,
+    "changePct": 3.33
   },
   "spx": {
     "value": 7301.33,
     "changePct": 1.46
   },
   "fred": {
-    "10y_treasury": {
+    "10y_treasury": null,
+    "10y_real_rate": {
       "date": "2026-12-17",
-      "value": 4.99
-    },
-    "10y_real_rate": null
+      "value": 2.86
+    }
   },
   "goldapi": null,
   "correlations": {
     "dataPoints": 120,
     "minRequired": 10,
     "dxy": -0.915,
-    "realRate": -0.668,
+    "realRate": -0.671,
     "vix": -0.776,
     "btc": 0.744,
     "spx": 0.79
