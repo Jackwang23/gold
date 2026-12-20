@@ -1,45 +1,51 @@
 {
-  "fetchedAt": "2026-12-20T20:06:09.463296+00:00",
+  "fetchedAt": "2026-12-20T23:35:11.770827+00:00",
   "gold": {
-    "price": 3657.75,
-    "updatedAt": "2026-12-20T20:05:32Z"
+    "price": 3667.929932,
+    "updatedAt": "2026-12-20T23:34:32Z"
   },
   "silver": {
-    "price": 42.906502,
-    "updatedAt": "2026-12-20T20:05:31Z"
+    "price": 43.281502,
+    "updatedAt": "2026-12-20T23:34:31Z"
   },
   "dxy": {
-    "value": 106.29,
-    "changePct": 0.23
+    "value": 106.4,
+    "changePct": 0.11
   },
   "vix": {
     "value": 17.39,
     "changePct": -14.67
   },
   "wti": {
-    "value": 80.69,
-    "changePct": -1.01
+    "value": 81.14,
+    "changePct": -0.14
   },
   "btc": {
-    "value": 46841.93,
-    "changePct": -0.44
+    "value": 46255.94,
+    "changePct": -1.68
   },
   "spx": {
     "value": 7301.33,
     "changePct": 1.46
   },
   "fred": {
-    "10y_treasury": null,
-    "10y_real_rate": null
+    "10y_treasury": {
+      "date": "2026-12-17",
+      "value": 4.99
+    },
+    "10y_real_rate": {
+      "date": "2026-12-17",
+      "value": 2.86
+    }
   },
   "goldapi": null,
   "correlations": {
     "dataPoints": 120,
     "minRequired": 10,
-    "dxy": -0.914,
-    "realRate": -0.661,
+    "dxy": -0.913,
+    "realRate": -0.663,
     "vix": -0.766,
-    "btc": 0.753,
+    "btc": 0.752,
     "spx": 0.795
   },
   "news": [
@@ -71,27 +77,21 @@
   "newsDebug": {
     "fedError": null,
     "wscnError": "ConnectionError: HTTPSConnectionPool(host='api-prod.wallstreetcn.com', port=443): Max retries exceeded with url: /apiv1/content/lives?channel=global-channel&client=pc&cursor=0&limit=15 (Caused by NameResolutionError(\"HTTPSConnection(host='api-prod.wallstreetcn.com', port=443): Failed to resolve 'api-prod.wallstreetcn.com' ([Errno -2] Name or service not known)\"))",
-    "avError": "接口返回但没有feed字段，原始响应片段: {'Information': 'Thank you for using Alpha Vantage! This is a premium endpoint. You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly unlock all premium en"
+    "avError": "节流跳过(Alpha Vantage每4小时才调用一次,避免超出免费额度)"
   },
   "priceAction": {
     "alwaysIn": "long",
     "bullTrendBarsInLast3": 1,
     "bearTrendBarsInLast3": 1,
-    "isTrendStructure": true,
+    "isTrendStructure": false,
     "signalBarBull": true,
     "signalBarPrice": 3677.9,
-    "measuredMoveLow": 3720.5,
-    "measuredMoveHigh": 3763.1,
-    "sma20": 3675.23,
-    "currentPrice": 3677.9
+    "measuredMoveLow": 3714.2,
+    "measuredMoveHigh": 3742.2,
+    "sma20": 3674.64,
+    "currentPrice": 3686.2
   },
   "bars1h": [
-    {
-      "open": 3696.0,
-      "high": 3702.5,
-      "low": 3694.10009765625,
-      "close": 3695.800048828125
-    },
     {
       "open": 3696.0,
       "high": 3704.699951171875,
@@ -325,6 +325,12 @@
       "high": 3677.89990234375,
       "low": 3664.800048828125,
       "close": 3677.89990234375
+    },
+    {
+      "open": 3682.800048828125,
+      "high": 3687.89990234375,
+      "low": 3682.5,
+      "close": 3686.199951171875
     }
   ],
   "bars4h": [
@@ -498,9 +504,9 @@
     },
     {
       "open": 3673.39990234375,
-      "high": 3677.89990234375,
+      "high": 3687.89990234375,
       "low": 3664.300048828125,
-      "close": 3677.89990234375
+      "close": 3686.199951171875
     }
   ],
   "calendar": null,
