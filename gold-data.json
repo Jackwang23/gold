@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-20T11:12:05.762155+00:00",
+  "fetchedAt": "2026-12-20T16:10:57.129858+00:00",
   "gold": {
     "price": 3657.75,
-    "updatedAt": "2026-12-20T11:11:31Z"
+    "updatedAt": "2026-12-20T16:10:31Z"
   },
   "silver": {
     "price": 42.906502,
-    "updatedAt": "2026-12-20T11:11:30Z"
+    "updatedAt": "2026-12-20T16:10:31Z"
   },
   "dxy": {
     "value": 106.29,
@@ -21,29 +21,23 @@
     "changePct": -1.01
   },
   "btc": {
-    "value": 46391.56,
-    "changePct": -1.39
+    "value": 46487.04,
+    "changePct": -1.19
   },
   "spx": {
     "value": 7301.33,
     "changePct": 1.46
   },
   "fred": {
-    "10y_treasury": {
-      "date": "2026-12-17",
-      "value": 4.99
-    },
-    "10y_real_rate": {
-      "date": "2026-12-17",
-      "value": 2.86
-    }
+    "10y_treasury": null,
+    "10y_real_rate": null
   },
   "goldapi": null,
   "correlations": {
     "dataPoints": 120,
     "minRequired": 10,
     "dxy": -0.914,
-    "realRate": -0.663,
+    "realRate": -0.661,
     "vix": -0.766,
     "btc": 0.753,
     "spx": 0.795
@@ -77,7 +71,7 @@
   "newsDebug": {
     "fedError": null,
     "wscnError": "ConnectionError: HTTPSConnectionPool(host='api-prod.wallstreetcn.com', port=443): Max retries exceeded with url: /apiv1/content/lives?channel=global-channel&client=pc&cursor=0&limit=15 (Caused by NameResolutionError(\"HTTPSConnection(host='api-prod.wallstreetcn.com', port=443): Failed to resolve 'api-prod.wallstreetcn.com' ([Errno -2] Name or service not known)\"))",
-    "avError": "节流跳过(Alpha Vantage每4小时才调用一次,避免超出免费额度)"
+    "avError": "接口返回但没有feed字段，原始响应片段: {'Information': 'Thank you for using Alpha Vantage! This is a premium endpoint. You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly unlock all premium en"
   },
   "priceAction": {
     "alwaysIn": "long",
