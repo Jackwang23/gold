@@ -1,28 +1,28 @@
 {
-  "fetchedAt": "2026-12-20T23:35:11.770827+00:00",
+  "fetchedAt": "2026-12-21T02:41:54.223819+00:00",
   "gold": {
-    "price": 3667.929932,
-    "updatedAt": "2026-12-20T23:34:32Z"
+    "price": 3650.179932,
+    "updatedAt": "2026-12-21T02:41:02Z"
   },
   "silver": {
-    "price": 43.281502,
-    "updatedAt": "2026-12-20T23:34:31Z"
+    "price": 42.863998,
+    "updatedAt": "2026-12-21T02:41:32Z"
   },
   "dxy": {
-    "value": 106.4,
-    "changePct": 0.11
+    "value": 106.29,
+    "changePct": 0.0
   },
   "vix": {
     "value": 17.39,
     "changePct": -14.67
   },
   "wti": {
-    "value": 81.14,
-    "changePct": -0.14
+    "value": 81.37,
+    "changePct": 0.15
   },
   "btc": {
-    "value": 46255.94,
-    "changePct": -1.68
+    "value": 45851.08,
+    "changePct": -2.54
   },
   "spx": {
     "value": 7301.33,
@@ -33,20 +33,17 @@
       "date": "2026-12-17",
       "value": 4.99
     },
-    "10y_real_rate": {
-      "date": "2026-12-17",
-      "value": 2.86
-    }
+    "10y_real_rate": null
   },
   "goldapi": null,
   "correlations": {
     "dataPoints": 120,
     "minRequired": 10,
-    "dxy": -0.913,
-    "realRate": -0.663,
-    "vix": -0.766,
-    "btc": 0.752,
-    "spx": 0.795
+    "dxy": -0.912,
+    "realRate": -0.653,
+    "vix": -0.756,
+    "btc": 0.762,
+    "spx": 0.8
   },
   "news": [
     {
@@ -80,36 +77,18 @@
     "avError": "节流跳过(Alpha Vantage每4小时才调用一次,避免超出免费额度)"
   },
   "priceAction": {
-    "alwaysIn": "long",
-    "bullTrendBarsInLast3": 1,
-    "bearTrendBarsInLast3": 1,
+    "alwaysIn": "short",
+    "bullTrendBarsInLast3": 0,
+    "bearTrendBarsInLast3": 2,
     "isTrendStructure": false,
     "signalBarBull": true,
     "signalBarPrice": 3677.9,
-    "measuredMoveLow": 3714.2,
-    "measuredMoveHigh": 3742.2,
-    "sma20": 3674.64,
-    "currentPrice": 3686.2
+    "measuredMoveLow": 3606.8,
+    "measuredMoveHigh": 3638.7,
+    "sma20": 3674.22,
+    "currentPrice": 3670.6
   },
   "bars1h": [
-    {
-      "open": 3696.0,
-      "high": 3704.699951171875,
-      "low": 3695.699951171875,
-      "close": 3697.800048828125
-    },
-    {
-      "open": 3697.800048828125,
-      "high": 3706.39990234375,
-      "low": 3697.60009765625,
-      "close": 3699.5
-    },
-    {
-      "open": 3699.60009765625,
-      "high": 3702.10009765625,
-      "low": 3689.39990234375,
-      "close": 3697.5
-    },
     {
       "open": 3697.5,
       "high": 3704.699951171875,
@@ -328,9 +307,27 @@
     },
     {
       "open": 3682.800048828125,
-      "high": 3687.89990234375,
+      "high": 3693.699951171875,
       "low": 3682.5,
-      "close": 3686.199951171875
+      "close": 3691.800048828125
+    },
+    {
+      "open": 3691.800048828125,
+      "high": 3705.5,
+      "low": 3684.39990234375,
+      "close": 3703.10009765625
+    },
+    {
+      "open": 3703.39990234375,
+      "high": 3708.0,
+      "low": 3685.89990234375,
+      "close": 3688.5
+    },
+    {
+      "open": 3688.5,
+      "high": 3690.39990234375,
+      "low": 3670.5,
+      "close": 3670.60009765625
     }
   ],
   "bars4h": [
@@ -504,9 +501,15 @@
     },
     {
       "open": 3673.39990234375,
-      "high": 3687.89990234375,
+      "high": 3693.699951171875,
       "low": 3664.300048828125,
-      "close": 3686.199951171875
+      "close": 3691.800048828125
+    },
+    {
+      "open": 3691.800048828125,
+      "high": 3708.0,
+      "low": 3670.5,
+      "close": 3670.60009765625
     }
   ],
   "calendar": null,
