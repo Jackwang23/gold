@@ -1,41 +1,41 @@
 {
-  "fetchedAt": "2026-12-22T16:11:35.236901+00:00",
+  "fetchedAt": "2026-12-22T21:29:20.566396+00:00",
   "gold": {
-    "price": 3599.629883,
-    "updatedAt": "2026-12-22T16:11:07Z"
+    "price": 3599.77002,
+    "updatedAt": "2026-12-22T21:29:07Z"
   },
   "silver": {
-    "price": 41.459,
-    "updatedAt": "2026-12-22T16:11:06Z"
+    "price": 41.476002,
+    "updatedAt": "2026-12-22T21:29:06Z"
   },
   "dxy": {
     "value": 106.12,
-    "changePct": -0.03
+    "changePct": -0.04
   },
   "vix": {
-    "value": 17.58,
-    "changePct": 3.41
+    "value": 17.38,
+    "changePct": 2.24
   },
   "wti": {
-    "value": 84.51,
-    "changePct": 3.14
+    "value": 84.5,
+    "changePct": 3.12
   },
   "btc": {
-    "value": 45356.31,
-    "changePct": 0.83
+    "value": 47694.58,
+    "changePct": 6.02
   },
   "spx": {
-    "value": 7300.32,
-    "changePct": -0.66
+    "value": 7318.07,
+    "changePct": -0.42
   },
   "fred": {
     "10y_treasury": {
-      "date": "2026-12-18",
-      "value": 4.98
+      "date": "2026-12-21",
+      "value": 5.02
     },
     "10y_real_rate": {
-      "date": "2026-12-18",
-      "value": 2.84
+      "date": "2026-12-21",
+      "value": 2.87
     }
   },
   "goldapi": null,
@@ -43,10 +43,10 @@
     "dataPoints": 120,
     "minRequired": 10,
     "dxy": -0.913,
-    "realRate": -0.645,
-    "vix": -0.742,
+    "realRate": -0.646,
+    "vix": -0.741,
     "btc": 0.774,
-    "spx": 0.804
+    "spx": 0.803
   },
   "news": [
     {
@@ -77,7 +77,7 @@
   "newsDebug": {
     "fedError": null,
     "wscnError": "ConnectionError: HTTPSConnectionPool(host='api-prod.wallstreetcn.com', port=443): Max retries exceeded with url: /apiv1/content/lives?channel=global-channel&client=pc&cursor=0&limit=15 (Caused by NameResolutionError(\"HTTPSConnection(host='api-prod.wallstreetcn.com', port=443): Failed to resolve 'api-prod.wallstreetcn.com' ([Errno -2] Name or service not known)\"))",
-    "avError": "接口返回但没有feed字段，原始响应片段: {'Information': 'Thank you for using Alpha Vantage! This is a premium endpoint. You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly unlock all premium en"
+    "avError": "节流跳过(Alpha Vantage每4小时才调用一次,避免超出免费额度)"
   },
   "priceAction": {
     "alwaysIn": "long",
@@ -85,43 +85,13 @@
     "bearTrendBarsInLast3": 0,
     "isTrendStructure": false,
     "signalBarBull": false,
-    "signalBarPrice": 3588.2,
-    "measuredMoveLow": 3651.45,
-    "measuredMoveHigh": 3682.7,
-    "sma20": 3618.7,
-    "currentPrice": 3620.2
+    "signalBarPrice": 3604.3,
+    "measuredMoveLow": 3647.05,
+    "measuredMoveHigh": 3677.2,
+    "sma20": 3612.45,
+    "currentPrice": 3616.9
   },
   "bars1h": [
-    {
-      "open": 3691.800048828125,
-      "high": 3705.5,
-      "low": 3684.39990234375,
-      "close": 3703.10009765625
-    },
-    {
-      "open": 3703.39990234375,
-      "high": 3708.0,
-      "low": 3685.89990234375,
-      "close": 3688.5
-    },
-    {
-      "open": 3688.5,
-      "high": 3690.39990234375,
-      "low": 3662.60009765625,
-      "close": 3668.5
-    },
-    {
-      "open": 3668.89990234375,
-      "high": 3675.60009765625,
-      "low": 3661.60009765625,
-      "close": 3675.10009765625
-    },
-    {
-      "open": 3675.199951171875,
-      "high": 3688.0,
-      "low": 3669.60009765625,
-      "close": 3685.10009765625
-    },
     {
       "open": 3685.39990234375,
       "high": 3686.89990234375,
@@ -329,17 +299,41 @@
     {
       "open": 3620.10009765625,
       "high": 3622.300048828125,
-      "low": 3619.5,
-      "close": 3620.199951171875
+      "low": 3609.39990234375,
+      "close": 3612.60009765625
+    },
+    {
+      "open": 3612.5,
+      "high": 3614.199951171875,
+      "low": 3602.10009765625,
+      "close": 3604.300048828125
+    },
+    {
+      "open": 3604.5,
+      "high": 3609.5,
+      "low": 3602.89990234375,
+      "close": 3607.10009765625
+    },
+    {
+      "open": 3607.5,
+      "high": 3614.699951171875,
+      "low": 3606.39990234375,
+      "close": 3611.10009765625
+    },
+    {
+      "open": 3611.10009765625,
+      "high": 3616.699951171875,
+      "low": 3605.0,
+      "close": 3616.699951171875
+    },
+    {
+      "open": 3616.699951171875,
+      "high": 3617.10009765625,
+      "low": 3614.300048828125,
+      "close": 3616.89990234375
     }
   ],
   "bars4h": [
-    {
-      "open": 3727.199951171875,
-      "high": 3734.5,
-      "low": 3693.0,
-      "close": 3721.699951171875
-    },
     {
       "open": 3721.199951171875,
       "high": 3748.199951171875,
@@ -512,7 +506,13 @@
       "open": 3601.800048828125,
       "high": 3638.39990234375,
       "low": 3600.10009765625,
-      "close": 3620.199951171875
+      "close": 3604.300048828125
+    },
+    {
+      "open": 3604.5,
+      "high": 3617.10009765625,
+      "low": 3602.89990234375,
+      "close": 3616.89990234375
     }
   ],
   "calendar": null,
