@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-26T00:36:12.036449+00:00",
+  "fetchedAt": "2026-12-26T06:42:43.597701+00:00",
   "gold": {
     "price": 3636.98999,
-    "updatedAt": "2026-12-26T00:35:43Z"
+    "updatedAt": "2026-12-26T06:42:13Z"
   },
   "silver": {
     "price": 42.622002,
-    "updatedAt": "2026-12-26T00:35:42Z"
+    "updatedAt": "2026-12-26T06:42:12Z"
   },
   "dxy": {
     "value": 106.06,
@@ -21,8 +21,8 @@
     "changePct": -0.44
   },
   "btc": {
-    "value": 49885.64,
-    "changePct": 1.42
+    "value": 48957.6,
+    "changePct": -0.47
   },
   "spx": {
     "value": 7430.93,
@@ -77,7 +77,7 @@
   "newsDebug": {
     "fedError": null,
     "wscnError": "ConnectionError: HTTPSConnectionPool(host='api-prod.wallstreetcn.com', port=443): Max retries exceeded with url: /apiv1/content/lives?channel=global-channel&client=pc&cursor=0&limit=15 (Caused by NameResolutionError(\"HTTPSConnection(host='api-prod.wallstreetcn.com', port=443): Failed to resolve 'api-prod.wallstreetcn.com' ([Errno -2] Name or service not known)\"))",
-    "avError": "接口返回但没有feed字段，原始响应片段: {'Information': 'Thank you for using Alpha Vantage! This is a premium endpoint. You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantly unlock all premium en"
+    "avError": "节流跳过(Alpha Vantage每4小时才调用一次,避免超出免费额度)"
   },
   "priceAction": {
     "alwaysIn": "long",
