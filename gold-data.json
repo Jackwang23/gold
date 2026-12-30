@@ -1,38 +1,38 @@
 {
-  "fetchedAt": "2026-12-30T17:29:23.699790+00:00",
+  "fetchedAt": "2026-12-30T22:54:42.208083+00:00",
   "gold": {
-    "price": 3518.0,
-    "updatedAt": "2026-12-30T17:28:56Z"
+    "price": 3526.330078,
+    "updatedAt": "2026-12-30T22:54:26Z"
   },
   "silver": {
-    "price": 40.373501,
-    "updatedAt": "2026-12-30T17:28:55Z"
+    "price": 40.495499,
+    "updatedAt": "2026-12-30T22:54:25Z"
   },
   "dxy": {
-    "value": 106.99,
-    "changePct": 0.16
+    "value": 106.96,
+    "changePct": 0.14
   },
   "vix": {
-    "value": 16.43,
-    "changePct": 5.66
+    "value": 16.82,
+    "changePct": 8.17
   },
   "wti": null,
   "btc": {
-    "value": 48631.19,
-    "changePct": 1.25
+    "value": 49551.15,
+    "changePct": 3.16
   },
   "spx": {
-    "value": 7346.67,
-    "changePct": -0.63
+    "value": 7331.44,
+    "changePct": -0.84
   },
   "fred": {
     "10y_treasury": {
-      "date": "2026-12-28",
-      "value": 5.04
+      "date": "2026-12-29",
+      "value": 5.07
     },
     "10y_real_rate": {
-      "date": "2026-12-28",
-      "value": 2.87
+      "date": "2026-12-29",
+      "value": 2.89
     }
   },
   "goldapi": null,
@@ -40,12 +40,16 @@
     "dataPoints": 120,
     "minRequired": 10,
     "dxy": -0.914,
-    "realRate": -0.562,
-    "vix": -0.588,
+    "realRate": -0.564,
+    "vix": -0.59,
     "btc": 0.836,
-    "spx": 0.807
+    "spx": 0.808
   },
   "news": [
+    {
+      "time": "12-30 19:00",
+      "text": "[Fed] Minutes of the Federal Open Market Committee, December 8-9, 2026"
+    },
     {
       "time": "12-18 16:00",
       "text": "[Fed] Bowman, Opening Remarks"
@@ -65,10 +69,6 @@
     {
       "time": "12-11 19:15",
       "text": "[Fed] Cook, Continuous Improvement in Financial Stability Analysis"
-    },
-    {
-      "time": "12-09 19:00",
-      "text": "[Fed] Federal Reserve issues FOMC statement"
     }
   ],
   "newsDebug": {
@@ -79,40 +79,16 @@
   "priceAction": {
     "alwaysIn": "short",
     "bullTrendBarsInLast3": 0,
-    "bearTrendBarsInLast3": 2,
+    "bearTrendBarsInLast3": 0,
     "isTrendStructure": false,
-    "signalBarBull": false,
-    "signalBarPrice": 3530.8,
-    "measuredMoveLow": 3473.2,
-    "measuredMoveHigh": 3501.35,
-    "sma20": 3556.69,
-    "currentPrice": 3529.5
+    "signalBarBull": true,
+    "signalBarPrice": 3536.8,
+    "measuredMoveLow": 3478.7,
+    "measuredMoveHigh": 3507.85,
+    "sma20": 3552.03,
+    "currentPrice": 3537.0
   },
   "bars1h": [
-    {
-      "open": 3617.5,
-      "high": 3628.0,
-      "low": 3613.699951171875,
-      "close": 3618.39990234375
-    },
-    {
-      "open": 3618.39990234375,
-      "high": 3625.199951171875,
-      "low": 3607.39990234375,
-      "close": 3625.10009765625
-    },
-    {
-      "open": 3624.60009765625,
-      "high": 3629.300048828125,
-      "low": 3613.800048828125,
-      "close": 3623.0
-    },
-    {
-      "open": 3622.800048828125,
-      "high": 3629.699951171875,
-      "low": 3616.60009765625,
-      "close": 3618.60009765625
-    },
     {
       "open": 3618.5,
       "high": 3630.10009765625,
@@ -325,9 +301,33 @@
     },
     {
       "open": 3530.699951171875,
-      "high": 3531.10009765625,
-      "low": 3526.699951171875,
-      "close": 3529.5
+      "high": 3533.800048828125,
+      "low": 3524.699951171875,
+      "close": 3527.699951171875
+    },
+    {
+      "open": 3527.89990234375,
+      "high": 3540.39990234375,
+      "low": 3527.5,
+      "close": 3536.800048828125
+    },
+    {
+      "open": 3536.699951171875,
+      "high": 3548.199951171875,
+      "low": 3531.300048828125,
+      "close": 3531.89990234375
+    },
+    {
+      "open": 3531.89990234375,
+      "high": 3541.89990234375,
+      "low": 3528.60009765625,
+      "close": 3533.10009765625
+    },
+    {
+      "open": 3533.39990234375,
+      "high": 3538.10009765625,
+      "low": 3531.199951171875,
+      "close": 3537.0
     }
   ],
   "bars4h": [
@@ -502,16 +502,22 @@
     {
       "open": 3568.199951171875,
       "high": 3570.0,
-      "low": 3526.699951171875,
-      "close": 3529.5
+      "low": 3524.699951171875,
+      "close": 3536.800048828125
+    },
+    {
+      "open": 3536.699951171875,
+      "high": 3548.199951171875,
+      "low": 3528.60009765625,
+      "close": 3537.0
     }
   ],
   "calendar": null,
   "calendarError": "HTTPError: 401 Client Error: Unauthorized for url: https://finnhub.io/api/v1/calendar/economic?token=d9e6h7pr01qh241amrugd9e6h7pr01qh241amrv0 | FMP备选也失败: 未设置 FMP_KEY 环境变量（可选数据源，不影响其他部分）",
   "cot": {
-    "netLong": 169813,
-    "change": 1256,
-    "reportDate": "2026-12-21"
+    "netLong": 166059,
+    "change": -3754,
+    "reportDate": "2026-12-28"
   },
   "cotError": null,
   "gld": null,
